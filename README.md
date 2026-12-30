@@ -2,7 +2,7 @@
 
 Course project for AI and Data Analytics (15350), Princess Sumaya University for Technology.
 
-**Authors:** Anas Abdulraheem (20240373), Nooraldeen Majdalany (20240377)
+**Authors:**  Nooraldeen Majdalany (20240377) ,Anas Abdulraheem (20240373)
 
 ## The problem
 
