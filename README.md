@@ -40,7 +40,3 @@ The random forest catches 67 of 95 frauds with 1 false alarm. Logistic regressio
 - `fraud_detection.ipynb`: all the code, step by step
 - `requirements.txt`: Python packages
 - `figures/`: plots used in the report
-
-## AI use
-
-We used an AI assistant (Claude, by Anthropic) to draft the code and the report.
