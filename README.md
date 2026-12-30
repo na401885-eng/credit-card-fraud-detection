@@ -13,7 +13,7 @@ Detect fraudulent card transactions when only about 0.17% of them are fraud. We 
 Credit Card Fraud Detection, Machine Learning Group, Université Libre de Bruxelles:
 https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
 
-The file is too large for this repository. Download it from the link and put `creditcard.csv` in the same folder as the notebook.
+The file is too large for this repository. Download it from the link and extract the dataset and put "creditcard.csv" in the same folder as fraud_detection.ipynb
 
 ## How to run
 
